@@ -111,8 +111,6 @@ def fazer_login(usuario, senha):
 **Validação pós-correção:**
 > *"o arquivo app.py foi atualizado. Faça uma nova varredura e me confirme se a vulnerabilidade de sql injection foi mitigada"*
 
-![Prompt mitigaçao no Hermes]`docs/images/04b-app-py-mitigacao.png`)*
-
 ---
 
 ### 2. Mentoria Defensiva em Servidor Ubuntu de Laboratório
