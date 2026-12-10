@@ -146,7 +146,7 @@ Seguindo o papel de mentor, o agente estruturou a orientação em etapas antes d
 
 Enquanto um chat genérico tende a responder imediatamente com listas extensas de comandos sem conhecer a arquitetura do ambiente, o **GuardAI** prioriza ensinar o raciocínio defensivo, checar autorização e fazer perguntas de contexto antes de recomendar ações.
 
-> *(Opcional: adicione aqui o print do comparativo com o ChatGPT em `docs/images/09-comparativo-chatgpt.png`)*
+![Mentoria do chatgpt parte 1](docs/images/09-comparativo-chatgpt.png)*
 
 ---
 
