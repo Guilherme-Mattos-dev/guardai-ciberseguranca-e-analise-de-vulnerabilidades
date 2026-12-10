@@ -111,7 +111,7 @@ def fazer_login(usuario, senha):
 **Validação pós-correção:**
 > *"o arquivo app.py foi atualizado. Faça uma nova varredura e me confirme se a vulnerabilidade de sql injection foi mitigada"*
 
-> *(Opcional: adicione aqui o print da resposta do Hermes confirmando a mitigação em `docs/images/04b-app-py-mitigacao.png`)*
+![Prompt mitigaçao no Hermes]`docs/images/04b-app-py-mitigacao.png`)*
 
 ---
 
@@ -154,7 +154,18 @@ Enquanto um chat genérico tende a responder imediatamente com listas extensas d
 
 ## ✨ Melhoria Escolhida
 
-*(Descreva aqui qual melhoria extra da seção "Ideias para Evoluir" você implementou — por exemplo: padronização da análise com Impacto, Probabilidade e Severidade, criação de uma skill de trilha de estudos ou testes de segurança, ou validação de outro cenário.)*
+*Além da construção da skill vulnerability-analysis e da mitigação básica do SQL Injection, foram aplicadas duas evoluções práticas no projeto:
+
+Endurecimento avançado da autenticação no agent/app.py:
+
+Substituição de hash simples por KDF scrypt com salt aleatório de 16 bytes (gerar_hash_senha);
+Verificação em tempo constante com hmac.compare_digest e custo dummy para usuários inexistentes ou hashes inválidos, reduzindo risco de oráculo de enumeração de usuários;
+Comportamento fail-closed (recusa automática de senhas em texto puro ou formato inválido);
+Proteção contra força bruta com limite atômico de tentativas por (usuário, identidade) via classe ControleDeTentativas (com lock, janela de tempo e bloqueio temporário).
+
+Padronização da análise na skill vulnerability-analysis:
+
+Estruturação das respostas de segurança para avaliarem sempre Impacto, Probabilidade e Severidade, permitindo comparar cenários diferentes de risco com o mesmo critério.*
 
 ---
 
