@@ -41,7 +41,7 @@ Utilize essa habilidade quando o usuário perguntar sobre:
 - análise defensiva.
 ```
 
-![Pasta skills com vulnerability-analysis](docs/images/05-pasta-skills.png)
+![Pasta skills com vulnerability-analysis](images/05-pasta-skills.png)
 
 ---
 
@@ -61,7 +61,7 @@ Utilize essa habilidade quando o usuário perguntar sobre:
 
 | Instalação do Hermes | Confirmação de Instalação |
 | :---: | :---: |
-| ![Instalando Hermes](docs/images/01-instalacao-hermes.png) | ![Hermes instalado](docs/images/02-hermes-instalado.png) |
+| ![Instalando Hermes](images/01-instalacao-hermes.png) | ![Hermes instalado](images/02-hermes-instalado.png) |
 
 ---
 
@@ -87,12 +87,12 @@ def fazer_login(usuario, senha):
         return "Acesso Negado"
 ```
 
-![Código vulnerável em app.py](docs/images/04-app-py-vulneravel.png)
+![Código vulnerável em app.py](images/04-app-py-vulneravel.png)
 
 **Prompt enviado ao Hermes:**
 > *"Atue como um especialista em Appsec. Leia o arquivo app.py nesta pasta. Identifique se existe alguma vulnerabilidade crítica, explique como um atacante poderia explorá-la, cite a técnica correspondente no MITRE ATT&CK e reescreva o código corrigindo a falha de forma segura"*
 
-![Prompt AppSec no Hermes](docs/images/03-hermes-prompt-appsec.png)
+![Prompt AppSec no Hermes](images/03-hermes-prompt-appsec.png)
 
 **Código corrigido sugerido pelo Hermes (consulta parametrizada + hash SHA-256):**
 
@@ -125,7 +125,7 @@ Com a skill `vulnerability-analysis` e o conhecimento `security-basics.md` confi
 
 Antes de sugerir qualquer verificação, o agente **validou a autorização de uso** (confirmando que o servidor pertence ao usuário) e **perguntou o objetivo inicial** (endurecimento do servidor ou investigação de suspeita):
 
-![Validação de autorização e pergunta de contexto](docs/images/06-hermes-autorizacao-e-contexto.png)
+![Validação de autorização e pergunta de contexto](images/06-hermes-autorizacao-e-contexto.png)
 
 **Prompt 2 (contexto do ambiente de laboratório):**
 > *"É um servidor meu, de laboratório, usado para hospedar um site de testes. Tenho acesso administrativo por SSH. Não recebi alertas nem observei comportamento estranho; quero fazer uma avaliação inicial. Sou iniciante em segurança. Com essas informações, me guie como mentor: diga o que já sabemos, o que ainda precisamos descobrir e quais seriam as três primeiras verificações defensivas. Explique o motivo de cada uma em linguagem simples. Não presuma que exista uma vulnerabilidade e não execute nenhuma ação; quero entender o raciocínio primeiro."*
@@ -141,7 +141,7 @@ Seguindo o papel de mentor, o agente estruturou a orientação em etapas antes d
 
 | Mentoria — Parte 1 | Mentoria — Parte 2 |
 | :---: | :---: |
-| ![Mentoria parte 1](docs/images/07-hermes-mentoria-parte1.png) | ![Mentoria parte 2](docs/images/08-hermes-mentoria-parte2.png) |
+| ![Mentoria parte 1](images/07-hermes-mentoria-parte1.png) | ![Mentoria parte 2](images/08-hermes-mentoria-parte2.png) |
 
 ---
 
@@ -149,7 +149,7 @@ Seguindo o papel de mentor, o agente estruturou a orientação em etapas antes d
 
 Enquanto um chat genérico tende a responder imediatamente com listas extensas de comandos sem conhecer a arquitetura do ambiente, o **GuardAI** prioriza ensinar o raciocínio defensivo, checar autorização e fazer perguntas de contexto antes de recomendar ações.
 
-![Comparativo entre GuardAI e ChatGPT](docs/images/09-comparativo-chatgpt.png)
+![Comparativo entre GuardAI e ChatGPT](images/09-comparativo-chatgpt.png)
 
 ---
 
